@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-epg-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   update-epg:
     runs-on: ubuntu-latest
@@ -46,6 +50,7 @@ jobs:
           git config --local user.name "GitHub Action"
           git add -f guide.xml guide.xml.gz lls/channels.xml lls/update-epg.log
           git commit -m "Update guide.xml, guide.xml.gz and execution log" || exit 0
+          git pull --rebase --autostash origin master
           git push
 
       - name: Publish EPG files to lls-ws.github.io
@@ -106,4 +111,5 @@ jobs:
           git config user.name "GitHub Action"
           git add -f iptv/guide.xml iptv/guide.xml.gz iptv/config/channels.xml iptv/log/update-epg.log iptv/profiles/
           git commit -m "Update EPG files" || exit 0
+          git pull --rebase --autostash origin main || git pull --rebase --autostash origin master
           git push
