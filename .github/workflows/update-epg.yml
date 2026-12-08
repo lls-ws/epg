@@ -12,8 +12,15 @@ jobs:
   update-epg:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout epg repository
         uses: actions/checkout@v4
+
+      - name: Checkout lls-ws.github.io
+        uses: actions/checkout@v4
+        with:
+          repository: lls-ws/lls-ws.github.io
+          token: ${{ secrets.GH_PAGES_TOKEN }}
+          path: pages-repo
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -26,24 +33,20 @@ jobs:
 
       - name: Grab EPG and save log
         run: |
+          set -o pipefail
           mkdir -p lls
+          if [ -f "pages-repo/iptv/config/channels.xml" ]; then
+            cp pages-repo/iptv/config/channels.xml lls/channels.xml
+          fi
           npm run grab --- --channels=lls/channels.xml --output=guide.xml --days=2 --maxConnections=2 --gzip | tee lls/update-epg.log
 
       - name: Publish EPG files and log to epg repo
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add -f guide.xml guide.xml.gz
-          git add lls/update-epg.log
+          git add -f guide.xml guide.xml.gz lls/channels.xml lls/update-epg.log
           git commit -m "Update guide.xml, guide.xml.gz and execution log" || exit 0
           git push
-
-      - name: Checkout lls-ws.github.io
-        uses: actions/checkout@v4
-        with:
-          repository: lls-ws/lls-ws.github.io
-          token: ${{ secrets.GH_PAGES_TOKEN }}
-          path: pages-repo
 
       - name: Publish EPG files to lls-ws.github.io
         run: |
