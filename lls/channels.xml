@@ -3,6 +3,12 @@
   <!-- 12 Canais via Mi TV (mi.tv) -->
   <channel site="mi.tv" site_id="br#a-e" lang="pt" xmltv_id="AELatinAmerica.us@Brazil">A&amp;E</channel>
   <channel site="mi.tv" site_id="br#amc-brasil" lang="pt" xmltv_id="AMCLatinAmerica.us@Brazil">AMC Brasil</channel>
+  <channel site="mi.tv" site_id="br#animal-planet" lang="pt" xmltv_id="AnimalPlanet.br@SD">Animal Planet</channel>
+  <channel site="mi.tv" site_id="br#axn" lang="pt" xmltv_id="AXN.br@SD">AXN</channel>
+  <channel site="mi.tv" site_id="br#cinemax" lang="pt" xmltv_id="Cinemax.br@SD">Cinemax</channel>
+  <channel site="mi.tv" site_id="br#space" lang="pt" xmltv_id="Space.ar@Brazil">Space</channel>
+  <channel site="mi.tv" site_id="br#tcm" lang="pt" xmltv_id="TCMLatinAmerica.us@Brazil">TCM</channel>
+  <channel site="mi.tv" site_id="br#tnt" lang="pt" xmltv_id="TNTLatinAmerica.us@Brazil">TNT</channel>
   <channel site="mi.tv" site_id="br#sony" lang="pt" xmltv_id="SonyChannel.br@SD">Sony</channel>
   <channel site="mi.tv" site_id="br#telecine-cult" lang="pt" xmltv_id="TelecineCult.br@SD">Telecine Cult</channel>
   <channel site="mi.tv" site_id="br#telecine-fun" lang="pt" xmltv_id="TelecineFun.br@SD">Telecine Fun</channel>
@@ -13,6 +19,16 @@
   <channel site="mi.tv" site_id="br#lifetime-brazil" lang="pt" xmltv_id="LifetimeLatinAmerica.us@Brazil">Lifetime Brazil</channel>
   <channel site="mi.tv" site_id="br#h2" lang="pt" xmltv_id="History2LatinAmerica.us@Brazil">History 2</channel>
   <channel site="mi.tv" site_id="br#history-channel" lang="pt" xmltv_id="History.br@SD">History Channel</channel>
+
+  <channel site="mi.tv" site_id="br#hbo" lang="pt" xmltv_id="HBO.br@SD">HBO</channel>
+  <channel site="mi.tv" site_id="br#hbo2" lang="pt" xmltv_id="HBO2.br@SD">HBO2</channel>
+  <channel site="mi.tv" site_id="br#hbo-family-hd" lang="pt" xmltv_id="HBOFamily.br@SD">HBO Family HD</channel>
+  <channel site="mi.tv" site_id="br#hbo-plus-brasil-hd" lang="pt" xmltv_id="HBOPlus.br@SD">HBO Plus HD</channel>
+  <channel site="mi.tv" site_id="br#hbo-signature" lang="pt" xmltv_id="HBOSignature.br@SD">HBO Signature</channel>
+  <channel site="mi.tv" site_id="br#max-1" lang="pt" xmltv_id="HBOMundi.br@SD">HBO Mundi</channel>
+  <channel site="mi.tv" site_id="br#max-up" lang="pt" xmltv_id="HBOPop.br@SD">HBO Pop</channel>
+
+  <channel site="mi.tv" site_id="br#hgtv" lang="pt" xmltv_id="HGTVLatinAmerica.us@Brazil">HGTV</channel>
 
   <!-- 12 Canais via Plex TV (plex.tv) -->
   <channel site="plex.tv" site_id="6685ad945ffde3f71a3977d5" lang="pt" xmltv_id="CindieTV.br@BR">Cindie TV</channel>
